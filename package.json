@@ -1,0 +1,12 @@
+{
+  "name": "al-baraka-grossiste",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npx vercel dev",
+    "users:setup": "node scripts/generate-users.mjs"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.2"
+  }
+}

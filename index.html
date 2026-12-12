@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7f8f5"><title>Al Baraka — Gestion commerciale</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <section id="login-screen" class="login-screen" hidden>
+    <form id="login-form" class="login-card">
+      <img class="login-logo" src="logo_al_baraka (1).svg" alt="Al Baraka">
+      <h1>Connexion à Al Baraka</h1>
+      <p>Connectez-vous avec le compte attribué à votre rôle.</p>
+      <label for="login-username">Nom d’utilisateur</label>
+      <input id="login-username" name="username" autocomplete="username" required>
+      <label for="login-password">Mot de passe</label>
+      <input id="login-password" name="password" type="password" autocomplete="current-password" required>
+      <button class="btn btn-primary" type="submit">Se connecter</button>
+      <div id="login-error" role="alert"></div>
+    </form>
+  </section>
+  <div class="app-shell" id="app-shell" hidden>
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="Al Baraka — Gestion commerciale"><img class="brand-logo" src="logo_al_baraka.svg" alt="Al Baraka, grossiste · plateforme"></a>
+      <div class="workspace"><span class="workspace-dot"></span><span>Grossiste alimentaire</span><span class="chevron">⌄</span></div>
+      <div class="nav-label">ESPACE DE TRAVAIL</div>
+      <nav id="nav"></nav>
+      <div class="sidebar-bottom"><div class="help-icon">?</div><div><b>Besoin d’aide ?</b><small>Guide de la plateforme</small></div><span>↗</span></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div class="breadcrumbs"><span>Al Baraka</span><span>/</span><b id="crumb">Vue d’ensemble</b></div><div class="top-actions"><span class="date-pill" id="today"></span><button class="icon-button" title="Notifications">♧<i></i></button><button class="profile" id="profile"></button></div></header>
+      <div class="content" id="content"></div>
+    </main>
+  </div>
+  <div class="toast" id="toast"></div>
+  <div class="modal-backdrop" id="modal"></div>
+  <script src="app.js"></script>
+  <script src="bonus.js"></script>
+  <script src="auth-client.js"></script>
+</body>
+</html>

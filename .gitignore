@@ -1,0 +1,9 @@
+node_modules/
+.vercel/
+.env
+.env.*
+!.env.example
+data/issued-invoices.json
+
+.vercel
+.env*
